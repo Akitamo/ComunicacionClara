@@ -11,7 +11,7 @@ def render_sidebar():
             </style>
         """, unsafe_allow_html=True)
 
-        st.image("logo.png", width=180)
+        st.image("Logo.png", width=180)
 
         # Header del Sidebar
         st.markdown("""
